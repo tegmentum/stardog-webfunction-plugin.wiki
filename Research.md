@@ -10,6 +10,17 @@
 - https://istio.io/latest/docs/reference/config/proxy_extensions/wasm-plugin/
 - https://mnt.io/2019/08/29/announcing-the-first-postgres-extension-to-run-webassembly/
 
+## SCRY
+- https://github.com/bas-stringer/scry
+- paper: http://ceur-ws.org/Vol-1795/paper30.pdf
+
+## Web of Functions
+- http://atzori.webofcode.org/projects/wfn/examples
+
+## SPARQL-function
+- http://ns.inria.fr/sparql-extension/
+
+## R2RML-f
 # Plugin ideas
 
 # list of functions to implement
